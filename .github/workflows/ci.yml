@@ -28,6 +28,8 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Lint
         run: pnpm lint
+      - name: Build Type Declarations
+        run: pnpm build:types
       - name: Run Tests
         run: pnpm test:ember
 

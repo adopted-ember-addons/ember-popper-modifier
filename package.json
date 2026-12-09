@@ -29,7 +29,7 @@
   },
   "scripts": {
     "build": "ember build --environment=production",
-    "build:types": "glint --declaration",
+    "build:types": "tsc --project tsconfig.declarations.json",
     "format": "prettier . --cache --write",
     "lint": "concurrently \"pnpm:lint:*(!fix)\" --names \"lint:\" --prefixColors auto",
     "lint:css": "stylelint \"**/*.css\"",
@@ -48,6 +48,7 @@
     "lint:yml": "prettier --check '**/*.yml'",
     "lint:yml:fix": "prettier --write '**/*.yml'",
     "prepack": "pnpm run build:types",
+    "postpack": "rimraf declarations",
     "start": "ember serve",
     "test": "concurrently \"pnpm:lint\" \"pnpm:test:*\" --names \"lint,test:\" --prefixColors auto",
     "test:ember": "ember test",
