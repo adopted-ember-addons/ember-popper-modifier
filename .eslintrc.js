@@ -15,7 +15,10 @@ module.exports = {
   env: {
     browser: true,
   },
-  rules: {},
+  rules: {
+    'ember/no-at-ember-render-modifiers': 'warn',
+    'ember/no-runloop': 'warn',
+  },
   overrides: [
     // ts files
     {
