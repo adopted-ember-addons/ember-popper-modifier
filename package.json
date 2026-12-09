@@ -87,7 +87,6 @@
     "@glint/environment-ember-loose": "^1.5.2",
     "@glint/environment-ember-template-imports": "^1.5.2",
     "@glint/template": "^1.5.2",
-    "@release-it-plugins/lerna-changelog": "^6.0.0",
     "@tsconfig/ember": "^3.0.10",
     "@types/eslint__js": "^8.42.3",
     "@types/qunit": "^2.19.12",
@@ -124,7 +123,7 @@
     "qunit": "^2.24.1",
     "qunit-dom": "^3.4.0",
     "qunit-wait-for": "^2.0.0",
-    "release-it": "^17.0.5",
+    "release-plan": "^0.20.1",
     "rimraf": "^5.0.1",
     "stylelint": "^16.19.1",
     "stylelint-config-standard": "^36.0.1",
@@ -137,6 +136,7 @@
   "peerDependencies": {
     "ember-source": ">= 4.8.0"
   },
+  "packageManager": "pnpm@10.33.0",
   "engines": {
     "node": "18.* || >= 20"
   },
@@ -146,26 +146,10 @@
   "publishConfig": {
     "registry": "https://registry.npmjs.org"
   },
-  "packageManager": "pnpm@10.33.0",
   "ember": {
     "edition": "octane"
   },
   "ember-addon": {
     "configPath": "tests/dummy/config"
-  },
-  "release-it": {
-    "plugins": {
-      "@release-it-plugins/lerna-changelog": {
-        "infile": "CHANGELOG.md",
-        "launchEditor": true
-      }
-    },
-    "git": {
-      "tagName": "v${version}"
-    },
-    "github": {
-      "release": true,
-      "tokenRef": "GITHUB_AUTH"
-    }
   }
 }
