@@ -11,3 +11,6 @@
 /pnpm-lock.yaml
 ember-cli-update.json
 *.html
+
+# Generated and maintained by Release Plan
+/CHANGELOG.md
