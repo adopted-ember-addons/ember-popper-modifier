@@ -2,7 +2,11 @@
 
 {{#if this.tooltipVisible}}
   {{#if this.referenceElement}}
-    <ToolTip @attachTo={{this.referenceElement}} @placement={{@placement}} ...attributes>
+    <ToolTip
+      @attachTo={{this.referenceElement}}
+      @placement={{@placement}}
+      ...attributes
+    >
       {{@content}}
     </ToolTip>
   {{/if}}

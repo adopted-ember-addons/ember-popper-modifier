@@ -1,11 +1,8 @@
 <span
-  {{popper-tooltip @attachTo
+  {{popper-tooltip
+    @attachTo
     placement=(if @placement @placement "top")
-    modifiers=(popper-modifier 'offset'
-      options=(hash
-        offset=(array 0 8)
-      )
-    )
+    modifiers=(popper-modifier "offset" options=(hash offset=(array 0 8)))
   }}
   id="tooltip"
   ...attributes
