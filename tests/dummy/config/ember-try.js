@@ -19,7 +19,7 @@ module.exports = async function () {
         name: 'ember-lts-4.12',
         npm: {
           devDependencies: {
-            'ember-source': '~5.8.0',
+            'ember-source': '~4.12.0',
           },
         },
       },
@@ -27,7 +27,7 @@ module.exports = async function () {
         name: 'ember-lts-5.12',
         npm: {
           devDependencies: {
-            'ember-source': '~4.12.0',
+            'ember-source': '~5.12.0',
           },
         },
       },
@@ -35,7 +35,7 @@ module.exports = async function () {
         name: 'ember-lts-6.12',
         npm: {
           devDependencies: {
-            'ember-source': '~4.12.0',
+            'ember-source': '~6.12.0',
           },
         },
       },
