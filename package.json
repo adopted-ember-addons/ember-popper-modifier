@@ -30,6 +30,7 @@
   "scripts": {
     "build": "ember build --environment=production",
     "build:types": "glint --declaration",
+    "postinstall": "husky install",
     "lint": "concurrently \"pnpm:lint:*(!fix)\" --names \"lint:\"",
     "lint:css": "stylelint \"**/*.css\"",
     "lint:css:fix": "concurrently \"pnpm:lint:css -- --fix\"",
@@ -45,15 +46,14 @@
     "lint:types": "glint",
     "lint:yml": "prettier --check '**/*.yml'",
     "lint:yml:fix": "prettier --write '**/*.yml'",
+    "prepack": "pnpm run build:types",
+    "prepublishOnly": "pinst --disable",
+    "postpublish": "pinst --enable",
+    "release": "release-it",
     "start": "ember serve",
     "test": "concurrently \"pnpm:lint\" \"pnpm:test:*\" --names \"lint,test:\"",
     "test:ember": "ember test",
-    "test:ember-compatibility": "ember try:each",
-    "release": "release-it",
-    "postinstall": "husky install",
-    "prepack": "pnpm run build:types",
-    "prepublishOnly": "pinst --disable",
-    "postpublish": "pinst --enable"
+    "test:ember-compatibility": "ember try:each"
   },
   "lint-staged": {
     "*.hbs": "ember-template-lint",
@@ -116,6 +116,7 @@
     "qunit-dom": "^3.2.1",
     "qunit-wait-for": "^2.0.0",
     "release-it": "^17.0.5",
+    "release-plan": "^0.20.1",
     "rimraf": "^5.0.1",
     "stylelint": "^15.11.0",
     "stylelint-config-standard": "^34.0.0",
@@ -128,6 +129,7 @@
   "peerDependencies": {
     "ember-source": ">= 4.8.0"
   },
+  "packageManager": "pnpm@10.33.0",
   "engines": {
     "node": "18.* || >= 20"
   },
@@ -137,7 +139,6 @@
   "publishConfig": {
     "registry": "https://registry.npmjs.org"
   },
-  "packageManager": "pnpm@10.33.0",
   "ember": {
     "edition": "octane"
   },
