@@ -2,6 +2,17 @@
 
 ## Release (2026-12-09)
 
+* ember-popper-modifier 4.2.1 (patch)
+
+#### :bug: Bug Fix
+* `ember-popper-modifier`
+  * [#967](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/967) Build type declarations only for addon code and verify in CI ([@jelhan](https://github.com/jelhan))
+
+#### Committers: 1
+- Jeldrik Hanschke ([@jelhan](https://github.com/jelhan))
+
+## Release (2026-12-09)
+
 * ember-popper-modifier 4.2.0 (minor)
 
 #### :rocket: Enhancement
