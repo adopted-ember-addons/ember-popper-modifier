@@ -1,5 +1,8 @@
 {
   "extends": "@tsconfig/ember/tsconfig.json",
+  "glint": {
+    "environment": ["ember-loose", "ember-template-imports"]
+  },
   "compilerOptions": {
     // allow declarations to be emitted when despite having glint-nocheck directives.
     // See https://github.com/typed-ember/glint/issues/599
@@ -19,9 +22,7 @@
       "ember-popper-modifier/test-support": ["addon-test-support"],
       "ember-popper-modifier/test-support/*": ["addon-test-support/*"],
       "*": ["types/*"]
-    }
-  },
-  "glint": {
-    "environment": "ember-loose"
+    },
+    "types": ["ember-source/types"]
   }
 }
