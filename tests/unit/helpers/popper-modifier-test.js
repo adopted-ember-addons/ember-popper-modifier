@@ -1,6 +1,6 @@
 import { module, test } from 'qunit';
 import { setupTest } from 'ember-qunit';
-import { buildPopperModifier } from 'ember-popper-modifier/helpers/popper-modifier';
+import { buildPopperModifier } from '#src/helpers/popper-modifier.ts';
 
 module('Unit | Helper | popper-modifier', function (hooks) {
   setupTest(hooks);

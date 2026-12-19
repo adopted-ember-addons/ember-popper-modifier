@@ -2,9 +2,9 @@ import { module, test } from 'qunit';
 import { setupRenderingTest } from 'ember-qunit';
 import { find, render } from '@ember/test-helpers';
 import { tracked } from '@glimmer/tracking';
-import { getPopperForElement } from 'ember-popper-modifier';
-import popperTooltip from 'ember-popper-modifier/modifiers/popper-tooltip';
-import didInsert from 'dummy/modifiers/did-insert';
+import { getPopperForElement } from '#src/index.ts';
+import popperTooltip from '#src/modifiers/popper-tooltip.ts';
+import didInsert from '../../../demo-app/modifiers/did-insert.ts';
 
 class State {
   @tracked referenceElement: HTMLElement | null = null;

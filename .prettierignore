@@ -3,13 +3,16 @@
 
 # compiled output
 /dist/
+/dist-*/
+/declarations/
 
 # misc
 /coverage/
-!.*
-.*/
-/pnpm-lock.yaml
-ember-cli-update.json
+pnpm-lock.yaml
+config/ember-cli-update.json
+*.yaml
+*.yml
+*.md
 *.html
 
 # Generated and maintained by Release Plan

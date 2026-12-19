@@ -4,14 +4,11 @@ import { clearRender, render, rerender } from '@ember/test-helpers';
 import { array } from '@ember/helper';
 import { tracked } from '@glimmer/tracking';
 import type { Placement as PopperPlacement } from '@popperjs/core';
-import {
-  getPopperForElement,
-  type CustomPopperOptions,
-} from 'ember-popper-modifier';
-import popper from 'ember-popper-modifier/modifiers/popper';
-import popperTooltip from 'ember-popper-modifier/modifiers/popper-tooltip';
-import popperModifier from 'ember-popper-modifier/helpers/popper-modifier';
-import didInsert from 'dummy/modifiers/did-insert';
+import { getPopperForElement, type CustomPopperOptions } from '#src/index.ts';
+import popper from '#src/modifiers/popper.ts';
+import popperTooltip from '#src/modifiers/popper-tooltip.ts';
+import popperModifier from '#src/helpers/popper-modifier.ts';
+import didInsert from '../../../demo-app/modifiers/did-insert.ts';
 
 class State {
   @tracked distance = 0;
