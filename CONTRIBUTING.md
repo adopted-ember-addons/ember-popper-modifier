@@ -6,6 +6,8 @@
 - `cd ember-popper-modifier`
 - `pnpm install`
 
+The Node.js version used for development and CI is pinned in `.node-version`. Version managers such as fnm, mise and nodenv pick it up automatically (asdf does with `legacy_version_file = yes`).
+
 ## Linting
 
 - `pnpm lint`
