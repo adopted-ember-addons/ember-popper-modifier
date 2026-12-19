@@ -16,7 +16,7 @@ importers:
         version: 2.11.8
       ember-auto-import:
         specifier: ^2.13.1
-        version: 2.13.2(@glint/template@1.11.2)(webpack@5.113.0(postcss@8.5.34))
+        version: 2.13.2(@glint/template@1.11.2)(webpack@5.113.0(postcss@8.5.35))
       ember-cli-babel:
         specifier: ^8.3.1
         version: 8.3.2(@babel/core@7.29.17)
@@ -192,12 +192,6 @@ importers:
       stylelint-config-standard:
         specifier: ^36.0.1
         version: 36.0.1(stylelint@16.26.1(typescript@5.9.3))
-      testdouble:
-        specifier: 3.20.0
-        version: 3.20.0
-      testdouble-qunit:
-        specifier: ^3.0.0
-        version: 3.0.3
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -206,7 +200,7 @@ importers:
         version: 8.75.0(eslint@9.39.5)(typescript@5.9.3)
       webpack:
         specifier: ^5.106.0
-        version: 5.113.0(postcss@8.5.34)
+        version: 5.113.0(postcss@8.5.35)
 
 packages:
 
@@ -4634,10 +4628,6 @@ packages:
     resolution: {integrity: sha512-41Cifkg6e8TylSpdtTpeLVMqvSBEVzTttHvERD741+pnZ8ANv0004MRL43QKPDlK9cGvNp6NZWZUBlbGXYxxng==}
     engines: {node: '>=0.12.0'}
 
-  is-plain-obj@1.1.0:
-    resolution: {integrity: sha512-yvkRyxmFKEOQ4pNXCmJG5AEQNlXJS5LaONXo5/cLdTZdWvsZ1ioJEonLGAosKlMWE8lwUy/bJzMjcw8az73+Fg==}
-    engines: {node: '>=0.10.0'}
-
   is-plain-obj@4.1.0:
     resolution: {integrity: sha512-+Pgi+vMuUNkJyExiMBt5IlFoMyKnr5zhJ4Uspz58WOhBF5QoIZkFyNHIbBAtHwzVAgk5RtndVNsDRN61/mmDqg==}
     engines: {node: '>=12'}
@@ -4656,10 +4646,6 @@ packages:
   is-regex@1.2.1:
     resolution: {integrity: sha512-MjYsKHO5O7mCsmRGxWcLWheFqN9DJ/2TmngvjKXihe6efViPqc274+Fx/4fYj/r03+ESvBdTXK0V6tA3rgez1g==}
     engines: {node: '>= 0.4'}
-
-  is-regexp@1.0.0:
-    resolution: {integrity: sha512-7zjFAPO4/gwyQAAgRRmqeEeyIICSdmCqa3tsVHMdBzaXXRiqopZL4Cyghg/XulGWrtABTpbnYYzzIRffLkP4oA==}
-    engines: {node: '>=0.10.0'}
 
   is-set@2.0.3:
     resolution: {integrity: sha512-iPAjerrse27/ygGLxw+EBR9agv9Y6uLeYVJMu+QNCoouJ1/1ri0mGrcWpfCqFZuzzx3WjtwxG098X+n4OuRkPg==}
@@ -5830,10 +5816,6 @@ packages:
   queue-microtask@1.2.3:
     resolution: {integrity: sha512-NuaNSa6flKT5JaSYQzJok04JzTL1CA6aGhv5rfLW3PgqA+M2ChpZQnAC8h8i4ZFkBS8X5RqkDBHA7r4hej3K9A==}
 
-  quibble@0.9.1:
-    resolution: {integrity: sha512-2EkLLm3CsBhbHfYEgBWHSJZZRpVHUZLeuJVEQoU/lsCqxcOvVkgVlF4nWv2ACWKkb0lgxgMh3m8vq9rhx9LTIg==}
-    engines: {node: '>= 0.14.0'}
-
   quick-temp@0.1.9:
     resolution: {integrity: sha512-yI0h7tIhKVObn03kD+Ln9JFi4OljD28lfaOsTdfpTR0xzrhGOod+q66CjGafUqYX2juUfT9oHIGrTBBo22mkRA==}
 
@@ -6465,10 +6447,6 @@ packages:
   string_decoder@1.3.0:
     resolution: {integrity: sha512-hkRX8U1WjJFd8LsDJ2yQ/wWWxaopEsABU1XfkM8A+j0+85JAGppt16cr1Whg6KIbb4okU6Mql6BOj+uup/wKeA==}
 
-  stringify-object-es5@2.5.0:
-    resolution: {integrity: sha512-vE7Xdx9ylG4JI16zy7/ObKUB+MtxuMcWlj/WHHr3+yAlQoN6sst2stU9E+2Qs3OrlJw/Pf3loWxL1GauEHf6MA==}
-    engines: {node: '>=0.10.0'}
-
   strip-ansi@4.0.0:
     resolution: {integrity: sha512-4XaJ2zQdCzROZDivEVIDPkcQn8LMFSa8kj8Gxb/Lnwzv9A8VctNZ+lfivC/sV3ivW8ElJTERXZoPBRrZKkNKow==}
     engines: {node: '>=4'}
@@ -6601,13 +6579,6 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  testdouble-qunit@3.0.3:
-    resolution: {integrity: sha512-HcDEL9V/XLMWW8gQ+T6BvCIde+6bFW4nXI3FSjcDJYRSSi8KNIbm1tcTediBIIXjsJ7ZtyavpkSlMew8g766gA==}
-
-  testdouble@3.20.0:
-    resolution: {integrity: sha512-P/wfyKF1P1AE8/VM6PXCtSQJyOgPObOg191TlVZnoSQw/hhFXvxIFM5yGJ7Bf9Hs0FX8677YCv3esVgPGSeTLg==}
-    engines: {node: '>= 16'}
-
   testem@3.21.5:
     resolution: {integrity: sha512-HvQM6RYYBGNmg+PSrK6x/SKeJVpp8z6zgEdi9VkBA9kfE7M7XSbF9h16QLycA3TntWr/bDS1iuasZdtz1qh9+g==}
     engines: {node: ^20.19.0 || ^22.12.0 || ^24.0.0 || >= 26.0.0}
@@ -6623,9 +6594,6 @@ packages:
 
   thenify@3.3.1:
     resolution: {integrity: sha512-RVZSIV5IG10Hk3enotrhvz0T9em6cyHBLkH/YAZuKqd8hRkKhSfCGIcP2KUY0EPxndzANBmNllzWPwak+bheSw==}
-
-  theredoc@1.0.0:
-    resolution: {integrity: sha512-KU3SA3TjRRM932jpNfD3u4Ec3bSvedyo5ITPI7zgWYnKep7BwQQaxlhI9qbO+lKJoRnoAbEVfMcAHRuKVYikDA==}
 
   through2@3.0.2:
     resolution: {integrity: sha512-enaDQ4MUyP2W6ZyT6EsMzqBPZaM/avg8iuo+l2d3QCs0J+6RaqkHV/2/lOwDTueBHeJ/2LG9lrLW3d5rWPucuQ==}
@@ -9735,14 +9703,14 @@ snapshots:
 
   babel-import-util@3.0.1: {}
 
-  babel-loader@8.4.1(@babel/core@7.29.17)(webpack@5.113.0(postcss@8.5.34)):
+  babel-loader@8.4.1(@babel/core@7.29.17)(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
       '@babel/core': 7.29.17
       find-cache-dir: 3.3.2
       loader-utils: 2.0.4
       make-dir: 3.1.0
       schema-utils: 2.7.1
-      webpack: 5.113.0(postcss@8.5.34)
+      webpack: 5.113.0(postcss@8.5.35)
 
   babel-plugin-debug-macros@0.2.0(@babel/core@7.29.17):
     dependencies:
@@ -10693,7 +10661,7 @@ snapshots:
 
   css-functions-list@3.3.3: {}
 
-  css-loader@5.2.7(webpack@5.113.0(postcss@8.5.34)):
+  css-loader@5.2.7(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.35)
       loader-utils: 2.0.4
@@ -10705,7 +10673,7 @@ snapshots:
       postcss-value-parser: 4.2.0
       schema-utils: 3.3.0
       semver: 7.8.6
-      webpack: 5.113.0(postcss@8.5.34)
+      webpack: 5.113.0(postcss@8.5.35)
 
   css-tree@3.2.1:
     dependencies:
@@ -10845,7 +10813,7 @@ snapshots:
 
   electron-to-chromium@1.5.505: {}
 
-  ember-auto-import@2.13.2(@glint/template@1.11.2)(webpack@5.113.0(postcss@8.5.34)):
+  ember-auto-import@2.13.2(@glint/template@1.11.2)(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
       '@babel/core': 7.29.17
       '@babel/plugin-proposal-class-properties': 7.18.6(@babel/core@7.29.17)
@@ -10856,7 +10824,7 @@ snapshots:
       '@embroider/macros': 1.21.4(@babel/core@7.29.17)(@glint/template@1.11.2)
       '@embroider/reverse-exports': 0.2.0
       '@embroider/shared-internals': 2.9.2
-      babel-loader: 8.4.1(@babel/core@7.29.17)(webpack@5.113.0(postcss@8.5.34))
+      babel-loader: 8.4.1(@babel/core@7.29.17)(webpack@5.113.0(postcss@8.5.35))
       babel-plugin-ember-modules-api-polyfill: 3.5.0
       babel-plugin-ember-template-compilation: 2.4.1
       babel-plugin-htmlbars-inline-precompile: 5.3.1
@@ -10866,7 +10834,7 @@ snapshots:
       broccoli-merge-trees: 4.2.0
       broccoli-plugin: 4.0.7
       broccoli-source: 3.0.1
-      css-loader: 5.2.7(webpack@5.113.0(postcss@8.5.34))
+      css-loader: 5.2.7(webpack@5.113.0(postcss@8.5.35))
       debug: 4.4.3
       fs-extra: 10.1.0
       fs-tree-diff: 2.0.1
@@ -10874,14 +10842,14 @@ snapshots:
       is-subdir: 1.2.0
       js-string-escape: 1.0.1
       lodash: 4.18.1
-      mini-css-extract-plugin: 2.10.2(webpack@5.113.0(postcss@8.5.34))
+      mini-css-extract-plugin: 2.10.2(webpack@5.113.0(postcss@8.5.35))
       minimatch: 3.1.5
       parse5: 6.0.1
       pkg-entry-points: 1.1.2
       resolve: 1.22.14
       resolve-package-path: 4.0.3
       semver: 7.8.6
-      style-loader: 2.0.0(webpack@5.113.0(postcss@8.5.34))
+      style-loader: 2.0.0(webpack@5.113.0(postcss@8.5.35))
       typescript-memoize: 1.1.1
       walk-sync: 3.0.0
     transitivePeerDependencies:
@@ -12857,8 +12825,6 @@ snapshots:
 
   is-number@7.0.0: {}
 
-  is-plain-obj@1.1.0: {}
-
   is-plain-obj@4.1.0: {}
 
   is-plain-object@5.0.0: {}
@@ -12876,8 +12842,6 @@ snapshots:
       gopd: 1.2.0
       has-tostringtag: 1.0.2
       hasown: 2.0.4
-
-  is-regexp@1.0.0: {}
 
   is-set@2.0.3: {}
 
@@ -13358,11 +13322,11 @@ snapshots:
 
   mimic-response@1.0.1: {}
 
-  mini-css-extract-plugin@2.10.2(webpack@5.113.0(postcss@8.5.34)):
+  mini-css-extract-plugin@2.10.2(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
-      schema-utils: 4.8.7(webpack@5.113.0(postcss@8.5.34))
+      schema-utils: 4.8.7(webpack@5.113.0(postcss@8.5.35))
       tapable: 2.3.6
-      webpack: 5.113.0(postcss@8.5.34)
+      webpack: 5.113.0(postcss@8.5.35)
 
   minimatch@10.2.5:
     dependencies:
@@ -13391,14 +13355,14 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.16.0(postcss@8.5.34)(webpack@5.113.0(postcss@8.5.34)):
+  minimizer-webpack-plugin@5.16.0(postcss@8.5.35)(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(webpack@5.113.0(postcss@8.5.34))
+      schema-utils: 4.8.7(webpack@5.113.0(postcss@8.5.35))
       terser: 5.51.4
-      webpack: 5.113.0(postcss@8.5.34)
+      webpack: 5.113.0(postcss@8.5.35)
     optionalDependencies:
-      postcss: 8.5.34
+      postcss: 8.5.35
 
   minipass-collect@2.0.1:
     dependencies:
@@ -13932,11 +13896,6 @@ snapshots:
 
   queue-microtask@1.2.3: {}
 
-  quibble@0.9.1:
-    dependencies:
-      lodash: 4.17.21
-      resolve: 1.22.14
-
   quick-temp@0.1.9:
     dependencies:
       mktemp: 2.0.4
@@ -14331,14 +14290,14 @@ snapshots:
       ajv: 6.15.0
       ajv-keywords: 3.5.2(ajv@6.15.0)
 
-  schema-utils@4.8.7(webpack@5.113.0(postcss@8.5.34)):
+  schema-utils@4.8.7(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(postcss@8.5.34)
+      webpack: 5.113.0(postcss@8.5.35)
 
   semver@5.7.2: {}
 
@@ -14712,11 +14671,6 @@ snapshots:
     dependencies:
       safe-buffer: 5.2.1
 
-  stringify-object-es5@2.5.0:
-    dependencies:
-      is-plain-obj: 1.1.0
-      is-regexp: 1.0.0
-
   strip-ansi@4.0.0:
     dependencies:
       ansi-regex: 3.0.1
@@ -14749,11 +14703,11 @@ snapshots:
 
   stubborn-utils@1.0.2: {}
 
-  style-loader@2.0.0(webpack@5.113.0(postcss@8.5.34)):
+  style-loader@2.0.0(webpack@5.113.0(postcss@8.5.35)):
     dependencies:
       loader-utils: 2.0.4
       schema-utils: 3.3.0
-      webpack: 5.113.0(postcss@8.5.34)
+      webpack: 5.113.0(postcss@8.5.35)
 
   styled_string@0.0.1: {}
 
@@ -14889,15 +14843,6 @@ snapshots:
       commander: 2.20.3
       source-map-support: 0.5.21
 
-  testdouble-qunit@3.0.3: {}
-
-  testdouble@3.20.0:
-    dependencies:
-      lodash: 4.17.21
-      quibble: 0.9.1
-      stringify-object-es5: 2.5.0
-      theredoc: 1.0.0
-
   testem@3.21.5(@babel/core@7.29.17)(ejs@3.1.10)(handlebars@4.7.10)(underscore@1.13.6):
     dependencies:
       '@xmldom/xmldom': 0.9.12
@@ -14982,8 +14927,6 @@ snapshots:
   thenify@3.3.1:
     dependencies:
       any-promise: 1.3.0
-
-  theredoc@1.0.0: {}
 
   through2@3.0.2:
     dependencies:
@@ -15345,7 +15288,7 @@ snapshots:
 
   webpack-sources@3.7.1: {}
 
-  webpack@5.113.0(postcss@8.5.34):
+  webpack@5.113.0(postcss@8.5.35):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -15358,8 +15301,8 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.0(postcss@8.5.34)(webpack@5.113.0(postcss@8.5.34))
-      schema-utils: 4.8.7(webpack@5.113.0(postcss@8.5.34))
+      minimizer-webpack-plugin: 5.16.0(postcss@8.5.35)(webpack@5.113.0(postcss@8.5.35))
+      schema-utils: 4.8.7(webpack@5.113.0(postcss@8.5.35))
       tapable: 2.3.6
       watchpack: 2.6.4
       webpack-sources: 3.7.1
