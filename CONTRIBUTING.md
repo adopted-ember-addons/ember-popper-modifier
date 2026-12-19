@@ -13,15 +13,26 @@ The Node.js version used for development and CI is pinned in `.node-version`. Ve
 - `pnpm lint`
 - `pnpm lint:fix`
 
+## Building the addon
+
+- `pnpm build`
+
 ## Running tests
 
 - `pnpm test` – Runs the test suite on the current Ember version
-- `pnpm test:ember --server` – Runs the test suite in "watch mode"
-- `pnpm test:ember-compatibility` – Runs the test suite against multiple Ember versions
 
-## Running the dummy application
+To run the test suite against another Ember version, apply one of the
+scenarios defined in `.try.mjs` (list them with `pnpm dlx @embroider/try list`):
+
+```sh
+pnpm dlx @embroider/try apply ember-lts-5.12
+pnpm install --no-lockfile
+ENABLE_COMPAT_BUILD=true pnpm test # only for scenarios that set ENABLE_COMPAT_BUILD
+```
+
+Applying a scenario changes `package.json`. Revert it with `git checkout package.json` afterwards.
+
+## Running the demo application
 
 - `pnpm start`
-- Visit the dummy application at [http://localhost:4200](http://localhost:4200).
-
-For more information on using ember-cli, visit [https://cli.emberjs.com/release/](https://cli.emberjs.com/release/).
+- Visit the URL Vite prints (by default [http://localhost:5173](http://localhost:5173)).
