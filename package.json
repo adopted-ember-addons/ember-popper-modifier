@@ -88,7 +88,7 @@
     "publint": "^0.3.25",
     "qunit": "^3.0.0",
     "qunit-dom": "^3.6.0",
-    "qunit-wait-for": "^2.0.0",
+    "qunit-wait-for": "^2.0.4",
     "release-plan": "^0.20.1",
     "rollup": "^4.68.8",
     "testem": "^3.21.5",

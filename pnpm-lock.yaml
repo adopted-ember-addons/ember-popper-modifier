@@ -136,7 +136,7 @@ importers:
         specifier: ^3.6.0
         version: 3.6.0
       qunit-wait-for:
-        specifier: ^2.0.0
+        specifier: ^2.0.4
         version: 2.0.4
       release-plan:
         specifier: ^0.20.1
