@@ -1,18 +1,22 @@
 {
   "solution": {
     "ember-popper-modifier": {
-      "impact": "patch",
-      "oldVersion": "4.2.0",
-      "newVersion": "4.2.1",
+      "impact": "major",
+      "oldVersion": "4.2.1",
+      "newVersion": "5.0.0",
       "tagName": "latest",
       "constraints": [
         {
+          "impact": "major",
+          "reason": "Appears in changelog section :boom: Breaking Change"
+        },
+        {
           "impact": "patch",
-          "reason": "Appears in changelog section :bug: Bug Fix"
+          "reason": "Appears in changelog section :house: Internal"
         }
       ],
       "pkgJSONPath": "./package.json"
     }
   },
-  "description": "## Release (2026-12-09)\n\n* ember-popper-modifier 4.2.1 (patch)\n\n#### :bug: Bug Fix\n* `ember-popper-modifier`\n  * [#967](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/967) Build type declarations only for addon code and verify in CI ([@jelhan](https://github.com/jelhan))\n\n#### Committers: 1\n- Jeldrik Hanschke ([@jelhan](https://github.com/jelhan))\n"
+  "description": "## Release (2026-12-26)\n\n* ember-popper-modifier 5.0.0 (major)\n\n#### :boom: Breaking Change\n* `ember-popper-modifier`\n  * [#974](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/974) Convert to v2 addon using @ember/addon-blueprint ([@jelhan](https://github.com/jelhan))\n\n#### :house: Internal\n* `ember-popper-modifier`\n  * [#976](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/976) Convert tests to template tag (.gts) ([@jelhan](https://github.com/jelhan))\n  * [#975](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/975) Pin Node.js version in .node-version and drop Volta ([@jelhan](https://github.com/jelhan))\n\n#### Committers: 1\n- Jeldrik Hanschke ([@jelhan](https://github.com/jelhan))\n"
 }
