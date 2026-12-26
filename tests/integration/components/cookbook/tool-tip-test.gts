@@ -3,9 +3,9 @@ import { setupRenderingTest } from 'ember-qunit';
 import { render, triggerEvent } from '@ember/test-helpers';
 import { on } from '@ember/modifier';
 import { tracked } from '@glimmer/tracking';
-import ToolTip from 'dummy/components/tool-tip';
-import WithToolTip from 'dummy/components/with-tool-tip';
-import didInsert from 'dummy/modifiers/did-insert';
+import ToolTip from '../../../../demo-app/components/tool-tip.gts';
+import WithToolTip from '../../../../demo-app/components/with-tool-tip.gts';
+import didInsert from '../../../../demo-app/modifiers/did-insert.ts';
 
 class State {
   @tracked buttonElement: HTMLElement | undefined;

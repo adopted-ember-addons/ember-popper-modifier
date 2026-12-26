@@ -12,56 +12,36 @@
  *     npx eslint --inspect-config
  *
  */
-import { fileURLToPath } from 'node:url';
-import { dirname } from 'node:path';
-import globals from 'globals';
+import babelParser from '@babel/eslint-parser';
 import js from '@eslint/js';
-
+import { defineConfig, globalIgnores } from 'eslint/config';
+import prettier from 'eslint-config-prettier';
+import emberTemplateLintMigration from 'eslint-plugin-ember/configs/template-lint-migration';
+import ember from 'eslint-plugin-ember/recommended';
+import { importX } from 'eslint-plugin-import-x';
+import n from 'eslint-plugin-n';
+import qunit from 'eslint-plugin-qunit';
+import globals from 'globals';
 import ts from 'typescript-eslint';
 
-import ember from 'eslint-plugin-ember/recommended';
-
-import eslintConfigPrettier from 'eslint-config-prettier';
-import qunit from 'eslint-plugin-qunit';
-import n from 'eslint-plugin-n';
-
-import babelParser from '@babel/eslint-parser';
-
-const parserOptions = {
-  esm: {
-    js: {
-      ecmaFeatures: { modules: true },
-      ecmaVersion: 'latest',
-      requireConfigFile: false,
-      babelOptions: {
-        plugins: [
-          [
-            '@babel/plugin-proposal-decorators',
-            { decoratorsBeforeExport: true },
-          ],
-        ],
-      },
-    },
-    ts: {
-      projectService: true,
-      tsconfigRootDir: dirname(fileURLToPath(import.meta.url)),
-    },
-  },
+const esmParserOptions = {
+  ecmaFeatures: { modules: true },
+  ecmaVersion: 'latest',
 };
 
-export default ts.config(
+const tsParserOptions = {
+  projectService: true,
+  tsconfigRootDir: import.meta.dirname,
+};
+
+export default defineConfig([
+  globalIgnores(['dist/', 'dist-*/', 'declarations/', 'coverage/', '!**/.*']),
   js.configs.recommended,
+  prettier,
   ember.configs.base,
   ember.configs.gjs,
   ember.configs.gts,
-  eslintConfigPrettier,
-  /**
-   * Ignores must be in their own object
-   * https://eslint.org/docs/latest/use/configure/ignore
-   */
-  {
-    ignores: ['dist/', 'node_modules/', 'coverage/', '!**/.*'],
-  },
+  ...emberTemplateLintMigration,
   /**
    * https://eslint.org/docs/latest/use/configure/configuration-files#configuring-linter-options
    */
@@ -79,7 +59,7 @@ export default ts.config(
   {
     files: ['**/*.{js,gjs}'],
     languageOptions: {
-      parserOptions: parserOptions.esm.js,
+      parserOptions: esmParserOptions,
       globals: {
         ...globals.browser,
       },
@@ -89,11 +69,29 @@ export default ts.config(
     files: ['**/*.{ts,gts}'],
     languageOptions: {
       parser: ember.parser,
-      parserOptions: parserOptions.esm.ts,
+      parserOptions: tsParserOptions,
+      globals: {
+        ...globals.browser,
+      },
     },
-    extends: [...ts.configs.recommendedTypeChecked, ember.configs.gts],
+    extends: [
+      ...ts.configs.recommendedTypeChecked,
+      // https://github.com/ember-cli/ember-addon-blueprint/issues/119
+      {
+        ...ts.configs.eslintRecommended,
+        files: undefined,
+      },
+      ember.configs.gts,
+    ],
+  },
+  {
+    files: ['src/**/*'],
+    plugins: {
+      'import-x': importX,
+    },
     rules: {
-      '@typescript-eslint/no-floating-promises': 'warn',
+      // require relative imports use full extensions
+      'import-x/extensions': ['error', 'always', { ignorePackages: true }],
     },
   },
   {
@@ -107,19 +105,7 @@ export default ts.config(
    * CJS node files
    */
   {
-    ...n.configs['flat/recommended-script'],
-    files: [
-      '**/*.cjs',
-      'config/**/*.js',
-      'tests/dummy/config/**/*.js',
-      'testem.js',
-      'testem*.js',
-      'index.js',
-      '.prettierrc.js',
-      '.stylelintrc.js',
-      '.template-lintrc.js',
-      'ember-cli-build.js',
-    ],
+    files: ['**/*.cjs'],
     plugins: {
       n,
     },
@@ -136,7 +122,6 @@ export default ts.config(
    * ESM node files
    */
   {
-    ...n.configs['flat/recommended-module'],
     files: ['**/*.mjs'],
     plugins: {
       n,
@@ -145,26 +130,10 @@ export default ts.config(
     languageOptions: {
       sourceType: 'module',
       ecmaVersion: 'latest',
-      parserOptions: parserOptions.esm.js,
+      parserOptions: esmParserOptions,
       globals: {
         ...globals.node,
       },
     },
   },
-  /**
-   * Custom overrides
-   */
-  {
-    files: ['**/*.{js,gjs,ts,gts}'],
-    rules: {
-      'ember/no-at-ember-render-modifiers': 'warn',
-      'ember/no-runloop': 'warn',
-    },
-  },
-  {
-    files: ['**/*.{ts,gts}'],
-    rules: {
-      '@typescript-eslint/no-floating-promises': 'warn',
-    },
-  },
-);
+]);
