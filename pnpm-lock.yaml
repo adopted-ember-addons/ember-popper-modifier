@@ -167,10 +167,10 @@ importers:
         version: 3.0.0
       prettier:
         specifier: ^3.8.2
-        version: 3.8.2
+        version: 3.10.3
       prettier-plugin-ember-template-tag:
         specifier: ^2.1.4
-        version: 2.1.9(prettier@3.8.2)
+        version: 2.1.9(prettier@3.10.3)
       qunit:
         specifier: ^2.25.0
         version: 2.26.0
@@ -5852,8 +5852,8 @@ packages:
     engines: {node: '>=10.13.0'}
     hasBin: true
 
-  prettier@3.8.2:
-    resolution: {integrity: sha512-8c3mgTe0ASwWAJK+78dpviD+A8EqhndQPUBpNUIPt6+xWlIigCwfN01lWr9MAede4uqXGTEKeQWTvzb3vjia0Q==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -14060,15 +14060,15 @@ snapshots:
 
   prepend-http@2.0.0: {}
 
-  prettier-plugin-ember-template-tag@2.1.9(prettier@3.8.2):
+  prettier-plugin-ember-template-tag@2.1.9(prettier@3.10.3):
     dependencies:
       '@babel/traverse': 8.1.8
       content-tag: 4.3.0
-      prettier: 3.8.2
+      prettier: 3.10.3
 
   prettier@2.8.8: {}
 
-  prettier@3.8.2: {}
+  prettier@3.10.3: {}
 
   pretty-ms@9.3.1:
     dependencies:
