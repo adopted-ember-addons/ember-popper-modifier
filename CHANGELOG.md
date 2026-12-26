@@ -1,5 +1,17 @@
 # Changelog
 
+## Release (2026-12-26)
+
+* ember-popper-modifier 4.2.2 (patch)
+
+#### :house: Internal
+* `ember-popper-modifier`
+  * [#976](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/976) Convert tests to template tag (.gts) ([@jelhan](https://github.com/jelhan))
+  * [#975](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/975) Pin Node.js version in .node-version and drop Volta ([@jelhan](https://github.com/jelhan))
+
+#### Committers: 1
+- Jeldrik Hanschke ([@jelhan](https://github.com/jelhan))
+
 ## Release (2026-12-09)
 
 * ember-popper-modifier 4.2.1 (patch)

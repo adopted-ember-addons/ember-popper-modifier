@@ -2,17 +2,17 @@
   "solution": {
     "ember-popper-modifier": {
       "impact": "patch",
-      "oldVersion": "4.2.0",
-      "newVersion": "4.2.1",
+      "oldVersion": "4.2.1",
+      "newVersion": "4.2.2",
       "tagName": "latest",
       "constraints": [
         {
           "impact": "patch",
-          "reason": "Appears in changelog section :bug: Bug Fix"
+          "reason": "Appears in changelog section :house: Internal"
         }
       ],
       "pkgJSONPath": "./package.json"
     }
   },
-  "description": "## Release (2026-12-09)\n\n* ember-popper-modifier 4.2.1 (patch)\n\n#### :bug: Bug Fix\n* `ember-popper-modifier`\n  * [#967](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/967) Build type declarations only for addon code and verify in CI ([@jelhan](https://github.com/jelhan))\n\n#### Committers: 1\n- Jeldrik Hanschke ([@jelhan](https://github.com/jelhan))\n"
+  "description": "## Release (2026-12-26)\n\n* ember-popper-modifier 4.2.2 (patch)\n\n#### :house: Internal\n* `ember-popper-modifier`\n  * [#976](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/976) Convert tests to template tag (.gts) ([@jelhan](https://github.com/jelhan))\n  * [#975](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/975) Pin Node.js version in .node-version and drop Volta ([@jelhan](https://github.com/jelhan))\n\n#### Committers: 1\n- Jeldrik Hanschke ([@jelhan](https://github.com/jelhan))\n"
 }
