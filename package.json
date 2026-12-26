@@ -64,7 +64,7 @@
     "*.{css,json,md,yml}": "prettier --write"
   },
   "dependencies": {
-    "@babel/core": "^7.29.0",
+    "@babel/core": "^8.0.0",
     "@popperjs/core": "^2.4.2",
     "ember-auto-import": "^2.13.1",
     "ember-cli-babel": "^8.3.1",
@@ -73,8 +73,8 @@
     "ember-template-imports": "^4.4.0"
   },
   "devDependencies": {
-    "@babel/eslint-parser": "^7.28.6",
-    "@babel/plugin-proposal-decorators": "^7.29.0",
+    "@babel/eslint-parser": "^8.0.0",
+    "@babel/plugin-proposal-decorators": "^8.0.0",
     "@ember/optional-features": "^3.0.0",
     "@ember/render-modifiers": "^4.0.0",
     "@ember/string": "^4.0.1",
