@@ -1,6 +1,6 @@
 {
   "name": "ember-popper-modifier",
-  "version": "4.2.1",
+  "version": "4.2.2",
   "description": "An Ember modifier for working with Popper.js.",
   "keywords": [
     "ember-addon"
