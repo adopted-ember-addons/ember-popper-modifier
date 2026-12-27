@@ -6,6 +6,7 @@
     ":automergeLinters",
     ":automergeTesters",
     ":automergeTypes",
+    ":pinOnlyDevDependencies",
     ":semanticCommitsDisabled",
     "helpers:pinGitHubActionDigests",
     "security:minimumReleaseAgeNpm"
