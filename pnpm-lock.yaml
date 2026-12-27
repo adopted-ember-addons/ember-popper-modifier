@@ -97,8 +97,8 @@ importers:
         specifier: ^7.4.1
         version: 7.5.0(@glimmer/component@2.2.1)
       ember-strict-application-resolver:
-        specifier: ^0.1.1
-        version: 0.1.1(@babel/core@8.1.9)
+        specifier: ^0.2.0
+        version: 0.2.0(@babel/core@8.1.9)
       eslint:
         specifier: ^10.15.0
         version: 10.17.0(jiti@2.7.0)
@@ -2781,8 +2781,8 @@ packages:
     peerDependencies:
       '@glimmer/component': '>= 1.1.2'
 
-  ember-strict-application-resolver@0.1.1:
-    resolution: {integrity: sha512-/49JZ2Yk2ggicAGIoFNWcz05llhe2i+/2dpH5Pv1KlwZOBKkqMMJpTKEB4IMg+FjKBiE0r2yxuZzo9Oly9vc1A==}
+  ember-strict-application-resolver@0.2.0:
+    resolution: {integrity: sha512-t+eAMNdzbJDFZGGlcCyaSvfPRYSXWC1fh1qi1qWjLgYu7T7jbSCXQHZOofXCkKA/8T/mbOsZzDQ1qgQxmyFzvA==}
 
   emoji-regex@10.3.0:
     resolution: {integrity: sha512-QpLs9D9v9kArv4lfDEgg1X/gN5XLnf/A6l9cs8SPZLRZR3ZkY9+kwIQTxm+fsSej5UMYGE8fdoaZVIBlqG0XTw==}
@@ -8930,7 +8930,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-strict-application-resolver@0.1.1(@babel/core@8.1.9):
+  ember-strict-application-resolver@0.2.0(@babel/core@8.1.9):
     dependencies:
       '@embroider/addon-shim': 1.11.0
       decorator-transforms: 2.4.0(@babel/core@8.1.9)

@@ -75,7 +75,7 @@
     "ember-page-title": "^9.1.0",
     "ember-qunit": "^9.2.1",
     "ember-source": "^7.4.1",
-    "ember-strict-application-resolver": "^0.1.1",
+    "ember-strict-application-resolver": "^0.2.0",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-ember": "^13.11.5",
