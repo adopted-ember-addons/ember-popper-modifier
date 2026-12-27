@@ -20,8 +20,8 @@
   },
   "packageRules": [
     {
-      "description": "Automerge all non-major updates if CI passes",
-      "matchUpdateTypes": ["minor", "patch", "digest", "pinDigest"],
+      "description": "Automerge all non-major updates and version pinning if CI passes",
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
       "automerge": true
     },
     {
@@ -31,6 +31,7 @@
         "release-plan/actions",
         "peter-evans/create-pull-request"
       ],
+      "matchUpdateTypes": ["major", "minor", "patch", "digest"],
       "automerge": false
     },
     {
