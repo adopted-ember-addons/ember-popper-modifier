@@ -8,32 +8,19 @@
     ":automergeTypes",
     ":semanticCommitsDisabled",
     "helpers:pinGitHubActionDigests",
-    "security:minimumReleaseAgeNpm",
-    "schedule:weekly"
+    "security:minimumReleaseAgeNpm"
   ],
-  "prHourlyLimit": 0,
   "platformAutomerge": false,
   "postUpdateOptions": ["pnpmDedupe"],
-  "lockFileMaintenance": { "enabled": true, "automerge": true },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": true
+  },
   "packageRules": [
     {
       "description": "Automerge all non-major updates if CI passes",
       "matchUpdateTypes": ["minor", "patch", "digest", "pinDigest"],
       "automerge": true
-    },
-    {
-      "description": "Group non-major development dependency updates (0.x stays separate as minors may be breaking)",
-      "matchManagers": ["npm"],
-      "matchDepTypes": ["devDependencies"],
-      "matchUpdateTypes": ["minor", "patch"],
-      "matchCurrentVersion": "!/^0/",
-      "groupName": "dev dependencies (non-major)"
-    },
-    {
-      "description": "Group non-major GitHub Actions updates",
-      "matchManagers": ["github-actions"],
-      "matchUpdateTypes": ["minor", "patch", "digest", "pinDigest"],
-      "groupName": "GitHub Actions (non-major)"
     },
     {
       "description": "Release tooling is not covered by CI and has write access, so review it manually",
@@ -42,7 +29,6 @@
         "release-plan/actions",
         "peter-evans/create-pull-request"
       ],
-      "groupName": "release tooling",
       "automerge": false
     },
     {
