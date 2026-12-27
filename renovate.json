@@ -11,6 +11,7 @@
     "helpers:pinGitHubActionDigests",
     "security:minimumReleaseAgeNpm"
   ],
+  "labels": ["dependencies"],
   "platformAutomerge": false,
   "postUpdateOptions": ["pnpmDedupe"],
   "lockFileMaintenance": {
