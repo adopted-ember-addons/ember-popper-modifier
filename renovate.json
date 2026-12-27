@@ -3,6 +3,8 @@
   "extends": [
     "config:recommended",
     ":configMigration",
+    ":automergeLinters",
+    ":automergeTypes",
     ":semanticCommitsDisabled",
     "helpers:pinGitHubActionDigests",
     "security:minimumReleaseAgeNpm",
