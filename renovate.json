@@ -12,6 +12,7 @@
     "security:minimumReleaseAgeNpm"
   ],
   "labels": ["dependencies"],
+  "prConcurrentLimit": 0,
   "platformAutomerge": false,
   "postUpdateOptions": ["pnpmDedupe"],
   "lockFileMaintenance": {
@@ -33,16 +34,6 @@
       ],
       "matchUpdateTypes": ["major", "minor", "patch", "digest"],
       "automerge": false
-    },
-    {
-      "description": "typescript-eslint requires typescript <6.1.0",
-      "matchPackageNames": ["typescript"],
-      "allowedVersions": "<6.1.0"
-    },
-    {
-      "description": "@embroider/addon-dev requires rollup ^4",
-      "matchPackageNames": ["rollup"],
-      "allowedVersions": "<5"
     }
   ]
 }
