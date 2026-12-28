@@ -62,7 +62,7 @@
     "@embroider/compat": "4.1.30",
     "@embroider/core": "4.6.11",
     "@embroider/macros": "1.21.4",
-    "@embroider/vite": "1.8.5",
+    "@embroider/vite": "1.8.6",
     "@eslint/js": "10.0.1",
     "@glimmer/component": "^2.2.1",
     "@glint/ember-tsc": "1.15.0",
