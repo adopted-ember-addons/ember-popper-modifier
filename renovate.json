@@ -34,11 +34,6 @@
       ],
       "matchUpdateTypes": ["major", "minor", "patch", "digest"],
       "automerge": false
-    },
-    {
-      "description": "Hold TypeScript below 7 until both @glint/ember-tsc and typescript-eslint support it (https://github.com/typescript-eslint/typescript-eslint/issues/10940)",
-      "matchPackageNames": ["typescript"],
-      "allowedVersions": "<7"
     }
   ]
 }
