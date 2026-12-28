@@ -1,4 +1,39 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"]
+  "extends": [
+    "config:recommended",
+    ":configMigration",
+    ":automergeLinters",
+    ":automergeTesters",
+    ":automergeTypes",
+    ":pinOnlyDevDependencies",
+    ":semanticCommitsDisabled",
+    "helpers:pinGitHubActionDigests",
+    "security:minimumReleaseAgeNpm"
+  ],
+  "labels": ["dependencies"],
+  "prConcurrentLimit": 0,
+  "platformAutomerge": false,
+  "postUpdateOptions": ["pnpmDedupe"],
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": true
+  },
+  "packageRules": [
+    {
+      "description": "Automerge all non-major updates and version pinning if CI passes",
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
+      "automerge": true
+    },
+    {
+      "description": "Release tooling is not covered by CI and has write access, so review it manually",
+      "matchPackageNames": [
+        "release-plan",
+        "release-plan/actions",
+        "peter-evans/create-pull-request"
+      ],
+      "matchUpdateTypes": ["major", "minor", "patch", "digest"],
+      "automerge": false
+    }
+  ]
 }
