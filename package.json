@@ -90,7 +90,7 @@
     "qunit-dom": "^3.6.0",
     "qunit-wait-for": "^2.0.4",
     "release-plan": "^0.20.1",
-    "rollup": "^4.68.8",
+    "rollup": "^5.0.0",
     "testem": "^3.21.5",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.74.0",
