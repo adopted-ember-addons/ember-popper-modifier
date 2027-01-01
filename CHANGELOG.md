@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2027-01-01)
+
+* ember-popper-modifier 5.0.1 (patch)
+
+#### :house: Internal
+* `ember-popper-modifier`
+  * [#1012](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/1012) Automerge dependency updates with Renovate ([@jelhan](https://github.com/jelhan))
+
+#### Committers: 1
+- Jeldrik Hanschke ([@jelhan](https://github.com/jelhan))
+
 ## Release (2026-12-26)
 
 * ember-popper-modifier 5.0.0 (major)

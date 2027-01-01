@@ -1,15 +1,11 @@
 {
   "solution": {
     "ember-popper-modifier": {
-      "impact": "major",
-      "oldVersion": "4.2.1",
-      "newVersion": "5.0.0",
+      "impact": "patch",
+      "oldVersion": "5.0.0",
+      "newVersion": "5.0.1",
       "tagName": "latest",
       "constraints": [
-        {
-          "impact": "major",
-          "reason": "Appears in changelog section :boom: Breaking Change"
-        },
         {
           "impact": "patch",
           "reason": "Appears in changelog section :house: Internal"
@@ -18,5 +14,5 @@
       "pkgJSONPath": "./package.json"
     }
   },
-  "description": "## Release (2026-12-26)\n\n* ember-popper-modifier 5.0.0 (major)\n\n#### :boom: Breaking Change\n* `ember-popper-modifier`\n  * [#974](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/974) Convert to v2 addon using @ember/addon-blueprint ([@jelhan](https://github.com/jelhan))\n\n#### :house: Internal\n* `ember-popper-modifier`\n  * [#976](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/976) Convert tests to template tag (.gts) ([@jelhan](https://github.com/jelhan))\n  * [#975](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/975) Pin Node.js version in .node-version and drop Volta ([@jelhan](https://github.com/jelhan))\n\n#### Committers: 1\n- Jeldrik Hanschke ([@jelhan](https://github.com/jelhan))\n"
+  "description": "## Release (2027-01-01)\n\n* ember-popper-modifier 5.0.1 (patch)\n\n#### :house: Internal\n* `ember-popper-modifier`\n  * [#1012](https://github.com/adopted-ember-addons/ember-popper-modifier/pull/1012) Automerge dependency updates with Renovate ([@jelhan](https://github.com/jelhan))\n\n#### Committers: 1\n- Jeldrik Hanschke ([@jelhan](https://github.com/jelhan))\n"
 }
